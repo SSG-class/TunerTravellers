@@ -28,17 +28,49 @@
     <string name="ErrorUsuarioVacio">Enter a username</string>
     <string name="ErrorRepetirContrasenia">Repeat your password</string>
     <string name="ErrorContraseniaNoCoincide">Passwords do not match</string>
-    <string name="ErrorCredencialesIncorrectas">The creedentials are wrong</string>
+    <string name="ErrorCredencialesIncorrectas">The credentials are wrong</string>
     <string name="ErrorUsuarioYaExiste">User already exists</string>
     <string name="ErrorCorreoNoRegistrado">No account exists with that mail</string>
+    <string name="item_nombre">Car name</string>
+    <string name="item_descripcion">Description</string>
 
 
-    <!-- Strings used for fragments for navigation -->
-    <string name="first_fragment_label">First Fragment</string>
-    <string name="second_fragment_label">Second Fragment</string>
-    <string name="next">Next</string>
-    <string name="previous">Previous</string>
-    <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- Scaffold: menus -->
+    <string name="menu_coches">Cars</string>
+    <string name="menu_contacto">Contact</string>
+    <string name="menu_preferencias">Preferences</string>
+    <string name="menu_cerrar_sesion">Log out</string>
+    <string name="drawer_opciones">Options</string>
+    <string name="drawer_cuenta">Account</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="action_buscar">Search</string>
+    <string name="action_ordenar">Sort</string>
+    <string name="buscar_hint">Search by name</string>
+    <string name="fab_anadir">Add car</string>
+    <string name="nav_header_nombre">Tuner Traveller</string>
+    <string name="nav_header_imagen">User photo</string>
+
+    <!-- Car list -->
+    <string name="tab_lista">All</string>
+    <string name="tab_favoritos">Favorites</string>
+    <string name="sin_favoritos">You don\'t have any favorite cars yet</string>
+
+    <!-- Contact -->
+    <string name="contacto_titulo">Contact us</string>
+    <string name="contacto_subtitulo">Choose how you want to talk to the TunerTravellers team</string>
+    <string name="contacto_llamar">Call</string>
+    <string name="contacto_whatsapp">WhatsApp</string>
+    <string name="contacto_email">Send email</string>
+    <string name="contacto_asunto">Query from the app</string>
+    <string name="contacto_sin_app">There is no app available for this action</string>
+
+    <!-- Preferences -->
+    <string name="pref_idioma">Language</string>
+    <string name="pref_idioma_desc">On: English · Off: Spanish</string>
+    <string name="pref_tema">Theme</string>
+    <string name="pref_tema_desc">On: dark · Off: light</string>
+    <string name="pref_notificaciones">Notifications</string>
+    <string name="pref_notificaciones_desc">On: push · Off: email</string>
 
 </resources>

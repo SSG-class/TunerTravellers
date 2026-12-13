@@ -3,65 +3,90 @@
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/nav_graph.xml"
+    android:id="@+id/nav_graph"
     app:startDestination="@id/main">
+
+    <!-- Cerrar sesión: vuelve al login y vacía toda la pila de pantallas -->
+    <action
+        android:id="@+id/action_global_to_inicioSesion"
+        app:destination="@id/inicioSesion"
+        app:popUpTo="@id/nav_graph"
+        app:popUpToInclusive="true" />
 
     <fragment
         android:id="@+id/main"
-        android:name="fragments.PaginaInicial"
-        android:label="fragment_pagina_inicial"
+        android:name="com.example.tunertravellers.fragments.PaginaInicial"
         tools:layout="@layout/fragment_pagina_inicial">
 
         <action
             android:id="@+id/action_paginaInicio_to_pantallaInicioSesion"
-            app:destination="@id/inicioSesion"/>
+            app:destination="@id/inicioSesion" />
         <action
             android:id="@+id/action_paginaInicio_to_pantallaRegistro"
-            app:destination="@id/pantallaRegistro"/>
+            app:destination="@id/pantallaRegistro" />
+        <action
+            android:id="@+id/action_paginaInicio_to_tab"
+            app:destination="@id/tabFragment"
+            app:popUpTo="@id/main"
+            app:popUpToInclusive="true" />
 
     </fragment>
 
     <fragment
         android:id="@+id/inicioSesion"
-        android:name="fragments.PantallaInicioSesion"
-        android:label="First Fragment"
-        tools:layout="@layout/activity_pantalla_inicio_sesion" >
+        android:name="com.example.tunertravellers.fragments.PantallaInicioSesion"
+        tools:layout="@layout/activity_pantalla_inicio_sesion">
 
         <action
             android:id="@+id/action_inicioSesion_to_recuperar"
             app:destination="@id/recuperarContrasenaLayout" />
         <action
             android:id="@+id/action_inicioSesion_to_home"
-            app:destination="@id/homeFragment" />
+            app:destination="@id/tabFragment"
+            app:popUpTo="@id/main"
+            app:popUpToInclusive="true" />
 
     </fragment>
 
     <fragment
         android:id="@+id/pantallaRegistro"
-        android:name="fragments.PantallaRegistro"
-        android:label="Second Fragment"
-        tools:layout="@layout/activity_pantalla_registro" >
+        android:name="com.example.tunertravellers.fragments.PantallaRegistro"
+        tools:layout="@layout/activity_pantalla_registro">
+
         <action
             android:id="@+id/action_registro_to_home"
-            app:destination="@id/homeFragment" />
+            app:destination="@id/tabFragment"
+            app:popUpTo="@id/main"
+            app:popUpToInclusive="true" />
 
     </fragment>
 
     <fragment
         android:id="@+id/recuperarContrasenaLayout"
-        android:name="fragments.RecuperacionContrasena"
-        android:label="Second Fragment"
-        tools:layout="@layout/fragment_recuperacion_contrasena" >
+        android:name="com.example.tunertravellers.fragments.RecuperacionContrasena"
+        tools:layout="@layout/fragment_recuperacion_contrasena">
 
         <action
             android:id="@+id/action_recuperar_to_InicioSesion"
-            app:destination="@id/inicioSesion" />
+            app:destination="@id/inicioSesion"
+            app:popUpTo="@id/inicioSesion"
+            app:popUpToInclusive="true" />
     </fragment>
 
+    <!-- Pantallas del Scaffold (menú inferior y menú lateral) -->
     <fragment
-        android:id="@+id/homeFragment"
-        android:name="fragments.HomeFragment"
-        android:label="HomeFragment"
-        tools:layout="@layout/fragment_home" />
+        android:id="@+id/tabFragment"
+        android:name="com.example.tunertravellers.fragments.TabFragment"
+        tools:layout="@layout/fragment_tab" />
+
+    <fragment
+        android:id="@+id/contactFragment"
+        android:name="com.example.tunertravellers.fragments.ContactFragment"
+        tools:layout="@layout/fragment_contact" />
+
+    <fragment
+        android:id="@+id/preferencesFragment"
+        android:name="com.example.tunertravellers.fragments.PreferencesFragment"
+        tools:layout="@layout/fragment_preferences" />
 
 </navigation>

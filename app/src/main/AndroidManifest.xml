@@ -11,6 +11,8 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.TunerTravellers">
+
+        <!-- Única Activity de la app: todas las pantallas son Fragments -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -21,19 +23,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name="fragments.PantallaRegistro"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
-        <activity
-            android:name="fragments.PantallaInicioSesion"
-            android:exported="false"
-            android:windowSoftInputMode="adjustResize" />
-        <activity
-            android:name=".MainActivity2"
-            android:exported="false"
-            android:theme="@style/Theme.TunerTravellers"
-            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
